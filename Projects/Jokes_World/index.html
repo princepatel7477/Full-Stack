@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101629">
+  <title>Jokes World | Laugh, Create & Save</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-a"></div><div class="glow glow-b"></div>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-icon">笑</span><span>Jokes<span class="accent">World</span></span></a>
+      <span class="top-tag"><i></i> GOOD VIBES ONLY</span>
+    </header>
+
+    <section class="hero">
+      <span class="eyebrow">✦ YOUR LITTLE CORNER OF HAPPINESS</span>
+      <h1>A little laugh<br><span>goes a long way.</span></h1>
+      <p>Discover jokes, create your own, and keep your favourites.</p>
+    </section>
+
+    <section class="toolbar">
+      <div class="language-picker">
+        <label for="language">JOKE LANGUAGE</label>
+        <select id="language">
+          <option value="en">🇬🇧 English</option>
+          <option value="hi">🇮🇳 हिन्दी</option>
+        </select>
+      </div>
+      <div class="auto-picker">
+        <label for="interval">AUTO CHANGE</label>
+        <select id="interval">
+          <option value="5000">Every 5 seconds</option>
+          <option value="8000" selected>Every 8 seconds</option>
+          <option value="12000">Every 12 seconds</option>
+          <option value="20000">Every 20 seconds</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="joke-card" aria-live="polite">
+      <div class="card-heading"><span>✦ RANDOM JOKE</span><span id="counter">JOKE #001</span></div>
+      <div class="big-emoji" id="emoji">😂</div>
+      <p class="setup" id="setup">Loading a little laughter...</p>
+      <div class="punchline-box">
+        <span id="punchLabel">THE PUNCHLINE</span>
+        <p id="punchline"></p>
+      </div>
+      <div class="actions">
+        <button class="primary" id="nextBtn">Another joke <b>↗</b></button>
+        <button class="square" id="saveCurrent" title="Save this joke" aria-label="Save this joke">♡</button>
+        <button class="square" id="copyCurrent" title="Copy this joke" aria-label="Copy this joke">▢</button>
+        <button class="square" id="shareCurrent" title="Share this joke" aria-label="Share this joke">↗</button>
+      </div>
+      <div class="auto-row">
+        <div><strong>Auto laugh mode</strong><small id="autoStatus">A new joke appears automatically</small></div>
+        <button id="autoToggle" class="toggle on" aria-label="Pause auto jokes"><span></span></button>
+      </div>
+      <p class="notice" id="notice" role="status"></p>
+    </section>
+
+    <section class="create-section">
+      <div class="section-title">
+        <div><span class="eyebrow">✎ YOUR CREATIVITY</span><h2>Write your own joke</h2></div>
+        <span class="section-emoji">📝</span>
+      </div>
+      <p class="section-desc">Got a funny thought? Add it here and save it to your personal joke collection.</p>
+      <form id="jokeForm">
+        <label for="mySetup">Your joke / सवाल</label>
+        <textarea id="mySetup" rows="2" maxlength="240" placeholder="Write the setup or question..." required></textarea>
+        <label for="myPunchline">Punchline / जवाब</label>
+        <textarea id="myPunchline" rows="2" maxlength="240" placeholder="Write the funny ending..." required></textarea>
+        <div class="form-bottom"><small id="formLanguage">Language: English</small><button class="primary" type="submit">Save my joke <b>＋</b></button></div>
+      </form>
+    </section>
+
+    <section class="saved-section">
+      <div class="section-title saved-heading">
+        <div><span class="eyebrow">♡ YOUR COLLECTION</span><h2>Saved jokes <span id="savedCount" class="count">0</span></h2></div>
+        <button class="text-button" id="clearSaved">Clear all</button>
+      </div>
+      <div id="savedList" class="saved-list">
+        <div class="empty-state"><span>📚</span><strong>Your collection is waiting!</strong><p>Save a joke you love or write your own.</p></div>
+      </div>
+    </section>
+
+    <footer>Made with <span>♥</span> and JavaScript API integration</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
