@@ -43,7 +43,6 @@ function showNotice(message) {
   clearTimeout(noticeTimer);
   noticeTimer = setTimeout(() => notice.textContent = "", 2200);
 }
-
 function getSaved() {
   try { return JSON.parse(localStorage.getItem("jokesWorldSaved") || "[]"); }
   catch { return []; }
