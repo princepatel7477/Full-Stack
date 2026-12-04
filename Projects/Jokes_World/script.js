@@ -47,7 +47,6 @@ function getSaved() {
   try { return JSON.parse(localStorage.getItem("jokesWorldSaved") || "[]"); }
   catch { return []; }
 }
-
 function storeSaved(items) {
   localStorage.setItem("jokesWorldSaved", JSON.stringify(items));
   renderSaved();
