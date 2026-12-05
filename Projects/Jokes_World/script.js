@@ -51,7 +51,6 @@ function storeSaved(items) {
   localStorage.setItem("jokesWorldSaved", JSON.stringify(items));
   renderSaved();
 }
-
 function renderJoke(joke) {
   currentJoke = joke;
   jokeCount += 1;
