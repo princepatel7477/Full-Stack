@@ -175,7 +175,7 @@ $("shareCurrent").addEventListener("click", async () => {
   } else copyText(text);
 });
 
-autoToggle.addEventListener("click", () => autoEnabled ? stopAuto() : startAuto());
+autoToggle.addEventListener("click",() => autoEnabled ? stopAuto() : startAuto());
 intervalSelect.addEventListener("change", () => autoEnabled && startAuto());
 
 languageSelect.addEventListener("change", () => {
