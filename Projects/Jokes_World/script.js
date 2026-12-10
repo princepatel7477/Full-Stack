@@ -7,7 +7,6 @@ const intervalSelect = $("interval");
 const nextBtn = $("nextBtn");
 const autoToggle = $("autoToggle");
 const notice = $("notice");
-
 const hindiJokes = [
   ["टीचर: बताओ, बिजली कहाँ से आती है?","स्टूडेंट: मामा के घर से! टीचर: कैसे? स्टूडेंट: जब भी बिजली जाती है, पापा कहते हैं—सालों ने फिर काट दी!"],
   ["पप्पू: डॉक्टर साहब, मुझे भूलने की बीमारी है।","डॉक्टर: कब से? पप्पू: कब से क्या?"],
