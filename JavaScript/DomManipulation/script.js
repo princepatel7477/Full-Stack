@@ -50,6 +50,7 @@
 
 const ar = ["prince", "patel", "Puneet", "singh", "palak", "patel"];
 
+
 const List= document .createElement("ol");
 ar.forEach(item) = {
   connst

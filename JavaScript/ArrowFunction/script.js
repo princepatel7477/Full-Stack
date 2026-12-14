@@ -7,7 +7,6 @@
 //     b = 5;
 //   return a + b;
 // });
-
 const a = () => {
   console.log("this is Arrow Function");
 };  
