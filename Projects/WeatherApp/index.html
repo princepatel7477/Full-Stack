@@ -1,0 +1,65 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mausam Ka Haal | Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="navbar-brand">
+                <i class="bi bi-cloud-sun-fill"></i>
+                Mausam <span>Ka Haal</span>
+            </div>
+
+            <button onclick="getCurrentLocation()" class="location-btn">
+                <i class="bi bi-crosshair"></i> My Location
+            </button>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <div id="weatherApp">
+
+            <div class="hero">
+                <p>YOUR PERSONAL WEATHER ASSISTANT</p>
+                <h1>Explore Weather <span>Anywhere.</span></h1>
+                <p class="subtitle">Discover weather around the world.</p>
+            </div>
+
+            <div class="search-box">
+                <i class="bi bi-search"></i>
+
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="Enter your city name..."
+                >
+
+                <button onclick="GetWeather()" id="searchBtn">
+                    Search
+                </button>
+            </div>
+
+            <p id="message"></p>
+
+            <div id="weatherContent"></div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
