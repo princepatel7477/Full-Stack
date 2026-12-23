@@ -1,13 +1,17 @@
-
-import Login from './pages/Login'
+import Sample from "./components/Sample";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
 
 const App = () => {
   return (
-    <> 
-    <div>App</div>
-    <Login />
-     </>
-  )
-}
+    <>
+      {/* <div>App</div>
+      <Sample /> */}
 
-export default App
+      <Login />
+      <Register/>
+    </>
+  );
+};
+
+export default App;

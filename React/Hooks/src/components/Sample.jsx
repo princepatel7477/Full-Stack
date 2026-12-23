@@ -1,10 +1,25 @@
-const Sample = () => {
-  return (
-    <> 
-    <div>Sample</div>
-  
-     </>
-  )
-}
+import { useState } from "react";
 
-export default Sample
+const Sample = () => {
+  const [text, setText] = useState("");
+
+  function taketext(e) {
+    setText(e.target.value);
+  }
+  return (
+    <>
+      <div>Sample</div>
+      <input
+        type="text"
+        name="sometext"
+        id="someText"
+        className="border"
+        onChange={taketext}
+      />
+
+      <p>{text}</p>
+    </>
+  );
+};
+
+export default Sample;
