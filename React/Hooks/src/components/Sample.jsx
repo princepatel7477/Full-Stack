@@ -6,6 +6,7 @@ const Sample = () => {
   function taketext(e) {
     setText(e.target.value);
   }
+  
   return (
     <>
       <div>Sample</div>

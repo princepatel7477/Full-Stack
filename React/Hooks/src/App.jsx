@@ -5,11 +5,11 @@ import Register from "./pages/Register";
 const App = () => {
   return (
     <>
-      {/* <div>App</div>
-      <Sample /> */}
+      {/ <div>App</div>
+      < Sample /> }
 
-      <Login />
-      <Register/>
+      {/* <Login />
+      <Register/> */}
     </>
   );
 };
