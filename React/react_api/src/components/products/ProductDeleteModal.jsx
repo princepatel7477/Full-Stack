@@ -28,7 +28,7 @@ const ProductDeleteModal = ({ isOpen, onClose, product, onDeleted }) => {
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm">
-      <div className="w-[420px] max-w-[calc(100%-2rem)] rounded bg-white shadow-xl">
+      <div className="w-\[420px\] max-w-[calc(100%-2rem)] rounded bg-white shadow-xl">
         <div className="flex items-center justify-between border-b p-4">
           <h2 className="text-xl">Delete Product</h2>
           <IoMdCloseCircleOutline
