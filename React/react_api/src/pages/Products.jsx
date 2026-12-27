@@ -6,6 +6,7 @@ import { TfiFaceSad } from "react-icons/tfi";
 import { FiEdit } from "react-icons/fi";
 import { IoTrash } from "react-icons/io5";
 import ProductEditModal from "../components/products/ProductEditModal";
+import ProductDeleteModal from "../components/products/ProductDeleteModal";
 
 const Products = () => {
   const [products, setProducts] = useState([]);
@@ -14,6 +15,7 @@ const Products = () => {
   const [error, setError] = useState(null);
 
   const [isProductEditModalOpen, setIsProductEditModalOpen] = useState(false);
+  const [isProductDeleteModalOpen, setIsProductDeleteModalOpen] = useState(false);
   const [selectedProduct, setSelectedProduct] = useState(null);
 
   const fetchProducts = async () => {
@@ -50,8 +52,8 @@ const Products = () => {
         </div>
       ) : products.length >= 0 ? (
         <div className="w-full grid grid-cols-4 gap-5 p-5">
-          {products.map((item, idx) => (
-            <div key={idx} className="border rounded shadow p-3">
+          {products.map((item) => (
+            <div key={item.id} className="border rounded shadow p-3">
               <div className="h-50 relative">
                 <img
                   src={item.image}
@@ -68,7 +70,13 @@ const Products = () => {
                   >
                     <FiEdit />
                   </div>
-                  <div className="border p-1.5 rounded-full hover:bg-red-300">
+                  <div
+                    className="border p-1.5 rounded-full hover:bg-red-300"
+                    onClick={() => {
+                      setSelectedProduct(item);
+                      setIsProductDeleteModalOpen(true);
+                    }}
+                  >
                     <IoTrash />
                   </div>
                 </div>
@@ -98,6 +106,19 @@ const Products = () => {
           isOpen={isProductEditModalOpen}
           onClose={() => setIsProductEditModalOpen(false)}
           product={selectedProduct}
+        />
+      )}
+
+      {isProductDeleteModalOpen && (
+        <ProductDeleteModal
+          isOpen={isProductDeleteModalOpen}
+          onClose={() => setIsProductDeleteModalOpen(false)}
+          product={selectedProduct}
+          onDeleted={(productId) =>
+            setProducts((currentProducts) =>
+              currentProducts.filter((product) => product.id !== productId),
+            )
+          }
         />
       )}
     </>
