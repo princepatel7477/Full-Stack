@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container-fluid">
+        <div class="row">
+
+            <!-- Sidebar -->
+            <div class="col-md-2 sidebar">
+
+                <div class="logo">
+                    <i class="bi bi-grid-1x2-fill"></i>
+                    AdminPro
+                </div>
+
+                <p class="menu-title">MAIN MENU</p>
+
+                <a href="#" class="menu-link active">
+                    <i class="bi bi-speedometer2"></i>
+                    Dashboard
+                </a>
+
+                <a href="#" class="menu-link">
+                    <i class="bi bi-people"></i>
+                    Users
+                </a>
+
+                <a href="#" class="menu-link">
+                    <i class="bi bi-box-seam"></i>
+                    Products
+                </a>
+
+                <a href="#" class="menu-link">
+                    <i class="bi bi-cart3"></i>
+                    Orders
+                </a>
+
+                <a href="#" class="menu-link">
+                    <i class="bi bi-bar-chart"></i>
+                    Analytics
+                </a>
+
+                <p class="menu-title mt-4">GENERAL</p>
+
+                <a href="#" class="menu-link">
+                    <i class="bi bi-gear"></i>
+                    Settings
+                </a>
+
+                <a href="#" class="menu-link">
+                    <i class="bi bi-box-arrow-right"></i>
+                    Logout
+                </a>
+
+            </div>
+
+
+            <!-- Main Content -->
+            <div class="col-md-10 main-content">
+
+                <!-- Navbar -->
+                <nav class="navbar topbar">
+
+                    <div>
+                        <h4>Dashboard Overview</h4>
+                        <p>Welcome back, Prince!</p>
+                    </div>
+
+                    <div class="nav-right">
+
+                        <div class="search-box">
+                            <i class="bi bi-search"></i>
+                            <input type="text" placeholder="Search here...">
+                        </div>
+
+                        <i class="bi bi-bell notification"></i>
+
+                        <div class="profile">
+                            P
+                        </div>
+
+                        <div>
+                            <h6>Prince Patel</h6>
+                            <small>Administrator</small>
+                        </div>
+
+                    </div>
+
+                </nav>
+
+
+                <!-- Dashboard Body -->
+                <div class="dashboard-body">
+
+                    <div class="page-heading">
+                        <div>
+                            <h3>Dashboard</h3>
+                            <p>Here's your business overview</p>
+                        </div>
+
+                        <button class="btn btn-primary">
+                            <i class="bi bi-download"></i>
+                            Download Report
+                        </button>
+                    </div>
+
+
+                    <!-- Statistics Cards -->
+                    <div class="row g-4">
+
+                        <div class="col-lg-3 col-sm-6">
+                            <div class="stat-card">
+
+                                <div class="card-top">
+                                    <div class="icon-box blue">
+                                        <i class="bi bi-people-fill"></i>
+                                    </div>
+
+                                    <span class="growth">+12.5%</span>
+                                </div>
+
+                                <h6>Total Users</h6>
+                                <h3>2,450</h3>
+
+                                <p>Compared to last month</p>
+
+                            </div>
+                        </div>
+
+
+                        <div class="col-lg-3 col-sm-6">
+                            <div class="stat-card">
+
+                                <div class="card-top">
+                                    <div class="icon-box green">
+                                        <i class="bi bi-cart-check-fill"></i>
+                                    </div>
+
+                                    <span class="growth">+8.2%</span>
+                                </div>
+
+                                <h6>Total Orders</h6>
+                                <h3>1,280</h3>
+
+                                <p>Compared to last month</p>
+
+                            </div>
+                        </div>
+
+
+                        <div class="col-lg-3 col-sm-6">
+                            <div class="stat-card">
+
+                                <div class="card-top">
+                                    <div class="icon-box orange">
+                                        <i class="bi bi-currency-rupee"></i>
+                                    </div>
+
+                                    <span class="growth">+15.8%</span>
+                                </div>
+
+                                <h6>Total Revenue</h6>
+                                <h3>₹85,000</h3>
+
+                                <p>Compared to last month</p>
+
+                            </div>
+                        </div>
+
+
+                        <div class="col-lg-3 col-sm-6">
+                            <div class="stat-card">
+
+                                <div class="card-top">
+                                    <div class="icon-box purple">
+                                        <i class="bi bi-box-seam"></i>
+                                    </div>
+
+                                    <span class="growth">+5.4%</span>
+                                </div>
+
+                                <h6>Total Products</h6>
+                                <h3>560</h3>
+
+                                <p>Compared to last month</p>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Analytics Section -->
+                    <div class="row g-4 mt-2">
+
+                        <div class="col-lg-8">
+
+                            <div class="content-card">
+
+                                <div class="section-heading">
+                                    <div>
+                                        <h5>Sales Analytics</h5>
+                                        <p>Monthly sales performance</p>
+                                    </div>
+
+                                    <select class="form-select">
+                                        <option>Last 6 Months</option>
+                                        <option>Last 12 Months</option>
+                                    </select>
+                                </div>
+
+                                <div class="chart-placeholder">
+                                    <i class="bi bi-bar-chart-line"></i>
+                                    <h5>Sales Analytics Chart</h5>
+                                    <p>Chart can be integrated using Chart.js</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-lg-4">
+
+                            <div class="content-card">
+
+                                <h5>Order Summary</h5>
+
+                                <div class="summary-item">
+                                    <span>Completed Orders</span>
+                                    <strong class="text-success">850</strong>
+                                </div>
+
+                                <div class="summary-item">
+                                    <span>Pending Orders</span>
+                                    <strong class="text-warning">120</strong>
+                                </div>
+
+                                <div class="summary-item">
+                                    <span>Cancelled Orders</span>
+                                    <strong class="text-danger">45</strong>
+                                </div>
+
+                                <div class="summary-item">
+                                    <span>Processing Orders</span>
+                                    <strong class="text-primary">265</strong>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Recent Orders -->
+                    <div class="content-card orders-section">
+
+                        <div class="section-heading">
+
+                            <div>
+                                <h5>Recent Orders</h5>
+                                <p>Latest customer transactions</p>
+                            </div>
+
+                            <button class="btn btn-outline-primary btn-sm">
+                                View All
+                            </button>
+
+                        </div>
+
+
+                        <div class="table-responsive">
+
+                            <table class="table align-middle">
+
+                                <thead>
+                                    <tr>
+                                        <th>Order ID</th>
+                                        <th>Customer</th>
+                                        <th>Product</th>
+                                        <th>Date</th>
+                                        <th>Amount</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                        <td>#ORD001</td>
+                                        <td>Rahul Sharma</td>
+                                        <td>Laptop</td>
+                                        <td>28 Dec 2026</td>
+                                        <td>₹45,000</td>
+                                        <td>
+                                            <span class="badge bg-success">Completed</span>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>#ORD002</td>
+                                        <td>Amit Verma</td>
+                                        <td>Mobile</td>
+                                        <td>27 Dec 2026</td>
+                                        <td>₹15,000</td>
+                                        <td>
+                                            <span class="badge bg-warning text-dark">Pending</span>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>#ORD003</td>
+                                        <td>Priya Singh</td>
+                                        <td>Headphones</td>
+                                        <td>26 Dec 2026</td>
+                                        <td>₹2,500</td>
+                                        <td>
+                                            <span class="badge bg-success">Completed</span>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>#ORD004</td>
+                                        <td>Neha Patel</td>
+                                        <td>Keyboard</td>
+                                        <td>25 Dec 2026</td>
+                                        <td>₹1,500</td>
+                                        <td>
+                                            <span class="badge bg-danger">Cancelled</span>
+                                        </td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Footer -->
+                    <footer>
+                        © 2026 AdminPro. All Rights Reserved.
+                    </footer>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
