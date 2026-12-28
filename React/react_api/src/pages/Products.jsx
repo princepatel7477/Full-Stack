@@ -87,7 +87,7 @@ const Products = () => {
                     ? item.title.slice(0, 50) + "..."
                     : item.title}
                 </p>
-                <p className="italics">{item.price}</p>
+                <p className="italics">₹{item.price *100  }</p>
               </div>
             </div>
           ))}
