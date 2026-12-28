@@ -68,5 +68,4 @@ const ProductDeleteModal = ({ isOpen, onClose, product, onDeleted }) => {
     </div>
   );
 };
-
 export default ProductDeleteModal;
