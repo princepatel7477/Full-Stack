@@ -19,7 +19,6 @@ const ProductDetails = () => {
       setLoading(true);
       setError(null);
       setProduct(null);
-
       try {
         const response = await api.get(`/products/${productId}`);
         if (isCurrentRequest) {
